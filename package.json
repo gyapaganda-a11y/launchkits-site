@@ -1,0 +1,39 @@
+{
+  "name": "launchkits-site",
+  "version": "1.0.0",
+  "description": "Free production business website. 4 industry presets, SEO-optimized, contact form, module-ready. Better than $50 templates.",
+  "author": "LaunchKits <hello@launchkits.dev>",
+  "homepage": "https://launchkits.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gyapaganda-a11y/launchkits-site"
+  },
+  "license": "MIT",
+  "keywords": ["business-website", "launchkits", "nextjs", "tailwind", "seo", "restaurant", "salon", "agency", "contractor", "small-business", "template"],
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.7.0",
+    "next": "16.2.2",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "resend": "^6.10.0",
+    "tailwind-merge": "^3.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.2",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
